@@ -1,0 +1,30 @@
+Found Resonance IF: -227.587 MHz
+
+Found Resonance Qubit: 171.566035 MHz
+
+[Rabi Fit Metrics]  Reduced Chi-Square: 1.5528, p-value: 0.0000
+Calibrated Pi Pulse Duration: 76 ns
+Calibrated Rabi Frequency: 0.00664 ± 0.00000 GHz
+Calibrated Rabi decay time: 33163.0 ± 8271.1 ns 
+
+[Power Rabi Fit Metrics]  Reduced Chi-Square: 0.8738, p-value: 0.8066
+Calibrated Optimal Pi Pulse Amplitude Factor: 1.0111
+Calibrated Power Rabi Frequency: 3.1168± 0.0217 (rad/a.u.)
+
+Separation Line Equation: Q = (88.6191) * I + (0.0066)
+
+[Fidelity Fit Metrics] Reduced Chi-Square: 86.2108, p-value: 0.0000
+Extracted Average Gate Fidelity: 97.829% ± 0.052%
+
+[Power Rabi Fidelity Fit Metrics] Reduced Chi-Square: 0.9649, p-value: 0.5421
+Extracted Average Gate Fidelity (Power Rabi): 99.835% ± 0.010%
+
+[T1 Fit Metrics] Reduced Chi-Square: 0.9383, p-value: 0.7486
+Extracted T1 Relaxation Time: 24.51 ± 0.30 μs
+
+[Ramsey Fit Metrics] Reduced Chi-Square: 1.3160, p-value: 0.0212
+Extracted T2* Time: 13.91 ± 0.36 μs
+Fringe Frequency (Detuning Check): 3.66 ± 0.00 MHz
+
+[Spin Echo Fit Metrics] Reduced Chi-Square: 0.8946, p-value: 0.7622
+Extracted T2 (Echo) Time: 28.62 ± 1.33 μs
