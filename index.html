@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Characterization of superconducting qubit qC1 using IQCC and QUA pulse programming.">
+  <title>Superconducting Qubit Characterization</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Project home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>IOCC / Quantum</span>
+      </a>
+      <div class="nav-links">
+        <a href="#results">Results</a>
+        <a href="#gallery">Measurements</a>
+        <a href="#method">Method</a>
+        <a class="nav-button" href="https://github.com/LaviOptimusGreenberg/IOCC_Project">View on GitHub</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid container" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">Superconducting Qubit Characterization</p>
+        <h1>Calibrating <span>qC1</span></h1>
+        <p class="lede">A complete characterization of a superconducting qubit using the IQCC cloud platform, QUA pulse programming, and calibrated I/Q readout.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#gallery">Explore measurements</a>
+          <a class="button button-secondary" href="Quantum_Computing_with_Superconductors%20(1).pdf">Open report <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Qubit characterization summary">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="qubit-core">
+          <span class="core-label">qC1</span>
+        </div>
+        <div class="stat-chip chip-resonator">
+          <span>Resonator IF</span>
+          <strong>-227.587 MHz</strong>
+        </div>
+        <div class="stat-chip chip-fidelity">
+          <span>Gate fidelity</span>
+          <strong>99.835%</strong>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="metrics container" id="results" aria-label="Key results">
+      <article>
+        <p>π-pulse duration</p>
+        <strong>76 <small>ns</small></strong>
+      </article>
+      <article>
+        <p>T1 relaxation</p>
+        <strong>24.51 <small>μs</small></strong>
+      </article>
+      <article>
+        <p>T2* Ramsey</p>
+        <strong>13.91 <small>μs</small></strong>
+      </article>
+      <article>
+        <p>T2 spin echo</p>
+        <strong>28.62 <small>μs</small></strong>
+      </article>
+    </section>
+
+    <section class="section container" id="method">
+      <div class="section-heading">
+        <p class="eyebrow">Experimental workflow</p>
+        <h2>From resonance to coherence</h2>
+      </div>
+      <div class="workflow">
+        <article>
+          <span class="step">01</span>
+          <div>
+            <h3>Find resonance</h3>
+            <p>Wide and narrow resonator scans identify the readout frequency.</p>
+          </div>
+        </article>
+        <article>
+          <span class="step">02</span>
+          <div>
+            <h3>Calibrate control</h3>
+            <p>Rabi and power-Rabi measurements determine the π-pulse parameters.</p>
+          </div>
+        </article>
+        <article>
+          <span class="step">03</span>
+          <div>
+            <h3>Characterize noise</h3>
+            <p>T1, Ramsey, and spin-echo experiments quantify relaxation and dephasing.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading gallery-heading">
+          <div>
+            <p class="eyebrow">Measurement gallery</p>
+            <h2>Experimental results</h2>
+          </div>
+          <p>Plots generated with the measured I/Q response and fit functions.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-card wide">
+            <button class="image-button" type="button" data-full="experimental_results/01_res_spectroscopy_wide.png" aria-label="Open wide resonator spectroscopy">
+              <img src="experimental_results/01_res_spectroscopy_wide.png" alt="Wide resonator spectroscopy">
+            </button>
+            <figcaption><span>01</span><div><strong>Wide resonator spectroscopy</strong><small>Initial frequency search</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/02_res_spectroscopy_narrow.png" aria-label="Open narrow resonator spectroscopy">
+              <img src="experimental_results/02_res_spectroscopy_narrow.png" alt="Narrow resonator spectroscopy">
+            </button>
+            <figcaption><span>02</span><div><strong>Narrow resonator spectroscopy</strong><small>IF resonance: -227.587 MHz</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/03_qubit_spectroscopy.png" aria-label="Open qubit spectroscopy">
+              <img src="experimental_results/03_qubit_spectroscopy.png" alt="Qubit spectroscopy">
+            </button>
+            <figcaption><span>03</span><div><strong>Qubit spectroscopy</strong><small>Transition at 171.566 MHz</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/04_rabi_oscillations.png" aria-label="Open Rabi oscillations">
+              <img src="experimental_results/04_rabi_oscillations.png" alt="Rabi oscillations">
+            </button>
+            <figcaption><span>04</span><div><strong>Rabi oscillations</strong><small>Calibrated π pulse: 76 ns</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/04b_power_rabi_amplitude.png" aria-label="Open power-Rabi amplitude">
+              <img src="experimental_results/04b_power_rabi_amplitude.png" alt="Power-Rabi amplitude calibration">
+            </button>
+            <figcaption><span>05</span><div><strong>Power-Rabi calibration</strong><small>Amplitude factor: 1.0111</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/05_state_discrimination.png" aria-label="Open state discrimination">
+              <img src="experimental_results/05_state_discrimination.png" alt="I/Q state discrimination">
+            </button>
+            <figcaption><span>06</span><div><strong>State discrimination</strong><small>LDA classifier on I/Q data</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/06_pi_pulse_fidelity.png" aria-label="Open pulse fidelity">
+              <img src="experimental_results/06_pi_pulse_fidelity.png" alt="Pi pulse fidelity by error amplification">
+            </button>
+            <figcaption><span>07</span><div><strong>π-pulse fidelity</strong><small>Average gate fidelity: 97.829%</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/06b_power_rabi_pi_fidelity.png" aria-label="Open power-Rabi pulse fidelity">
+              <img src="experimental_results/06b_power_rabi_pi_fidelity.png" alt="Power-Rabi pi pulse fidelity">
+            </button>
+            <figcaption><span>08</span><div><strong>Power-Rabi fidelity</strong><small>Average gate fidelity: 99.835%</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/07_t1_relaxation.png" aria-label="Open T1 relaxation">
+              <img src="experimental_results/07_t1_relaxation.png" alt="T1 relaxation measurement">
+            </button>
+            <figcaption><span>09</span><div><strong>T1 relaxation</strong><small>24.51 ± 0.30 μs</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/08_ramsey_t2_star.png" aria-label="Open Ramsey T2 star">
+              <img src="experimental_results/08_ramsey_t2_star.png" alt="Ramsey T2 star measurement">
+            </button>
+            <figcaption><span>10</span><div><strong>Ramsey T2*</strong><small>13.91 ± 0.36 μs</small></div></figcaption>
+          </figure>
+
+          <figure class="gallery-card">
+            <button class="image-button" type="button" data-full="experimental_results/09_spin_echo_t2.png" aria-label="Open spin echo T2">
+              <img src="experimental_results/09_spin_echo_t2.png" alt="Spin echo T2 measurement">
+            </button>
+            <figcaption><span>11</span><div><strong>Spin echo T2</strong><small>28.62 ± 1.33 μs</small></div></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing container">
+      <p class="eyebrow">About the project</p>
+      <h2>Built on an end-to-end characterization stack.</h2>
+      <p>Python, NumPy, SciPy, scikit-learn, Matplotlib, QUA, and the IQCC cloud client turn pulse sequences into fit parameters and reproducible measurement plots.</p>
+      <a class="button button-primary" href="https://github.com/LaviOptimusGreenberg/IOCC_Project">View source code <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>IOCC Project · qC1</span>
+      <span>Quantum characterization study</span>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Expanded measurement plot">
+    <button class="lightbox-close" type="button" aria-label="Close expanded plot">×</button>
+    <img src="" alt="">
+  </dialog>
+
+  <script>
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImage = lightbox.querySelector('img');
+    const closeButton = lightbox.querySelector('.lightbox-close');
+
+    document.querySelectorAll('.image-button').forEach((button) => {
+      button.addEventListener('click', () => {
+        lightboxImage.src = button.dataset.full;
+        lightboxImage.alt = button.querySelector('img').alt;
+        lightbox.showModal();
+      });
+    });
+
+    closeButton.addEventListener('click', () => lightbox.close());
+    lightbox.addEventListener('click', (event) => {
+      if (event.target === lightbox) lightbox.close();
+    });
+  </script>
+</body>
+</html>
