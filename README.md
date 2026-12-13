@@ -1,6 +1,6 @@
 # Superconducting Qubit Characterization
 
-[![View the project page](https://img.shields.io/badge/View-project_page-7c3aed?style=for-the-badge)](https://lavioptimusgreenberg.github.io/IOCC_Project/)
+[![View the project page](https://img.shields.io/badge/View-project_page-7c3aed?style=for-the-badge)](https://github.com/LaviOptimusGreenberg/IOCC_Project.git)
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![IQCC](https://img.shields.io/badge/IQCC-Cloud_Client-4f46e5)](https://www.iqcc.quantum-machines.co/)
 
