@@ -32,7 +32,7 @@ A characterization study of superconducting qubit **qC1** using the IQCC cloud p
 
 The interactive, static project page is available at:
 
-**https://github.com/LaviOptimusGreenberg/IOCC_Project.git**
+**https://github.com/LaviOptimusGreenberg/IQCC_Project.git**
 
 It includes the complete calibration summary and measurement gallery.
 
